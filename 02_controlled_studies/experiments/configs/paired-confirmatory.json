@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "suite": "paired",
+  "phase": "confirmatory",
+  "seed": 20260923,
+  "doc_offset": 0,
+  "n_docs": 200,
+  "doc_tokens": 192,
+  "max_new_tokens": 384,
+  "context_width": 4,
+  "wrong_keys": 128
+}
